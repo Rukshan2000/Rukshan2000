@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Rukshan2000?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%8C%8D%20public%20repos-6-ff4fd8?style=for-the-badge&labelColor=0d1117" height="40" alt="Public repositories"/></a> <img src="https://img.shields.io/badge/%F0%9F%94%92%20private%20repos-182-7c3aed?style=for-the-badge&labelColor=0d1117" height="40" alt="Private repositories"/>
+<a href="https://github.com/Rukshan2000?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%8C%8D%20public%20repos-6-ff4fd8?style=for-the-badge&labelColor=0d1117" height="40" alt="Public repositories"/></a> <img src="https://img.shields.io/badge/%F0%9F%94%92%20private%20repos-183-7c3aed?style=for-the-badge&labelColor=0d1117" height="40" alt="Private repositories"/>
 
 <img src="assets/card-web.svg" width="19%"/> <img src="assets/card-mobile.svg" width="19%"/> <img src="assets/card-desktop.svg" width="19%"/> <img src="assets/card-iot.svg" width="19%"/> <img src="assets/card-ext.svg" width="19%"/> 
 <img src="assets/card-ai.svg" width="19%"/> <img src="assets/card-3d.svg" width="19%"/> <img src="assets/card-api.svg" width="19%"/> <img src="assets/card-sec.svg" width="19%"/> <img src="assets/card-games.svg" width="19%"/> 
@@ -32,14 +32,14 @@
 
 <!--PROOF:START-->
 ```text
-  📦 188 repositories (182 private · client & production work)
-  🔥 1,083 contributions in the last 12 months
-  🟢 90 repos shipped to in the last 12 months
+  📦 189 repositories (183 private · client & production work)
+  🔥 1,085 contributions in the last 12 months
+  🟢 91 repos shipped to in the last 12 months
   📅 building since 2023
 
   languages across all repos
   JavaScript   ████████████████████ 49
-  TypeScript   ██████████████████   45
+  TypeScript   ███████████████████  46
   HTML         █████████████████    41
   Astro        ████                 10
   PHP          ██                   6
@@ -53,16 +53,16 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 03 Dec 2026 · 23:37 (Colombo)
+  ◉ LIVE · updated 04 Dec 2026 · 05:46 (Colombo)
 
   🔨 now building ...... cmb-ride
   🏆 most active repo .. passkey-kit
   📝 last commit ....... "Add SkyLife, Vegetation, and ImportedModels modules for enha"
   🌡️ mood .............. 🚀 shipping new features
-  🕐 local time ........ 23:37 — 🦉 night-owl mode / or asleep
+  🕐 local time ........ 05:46 — ☕ booting up with tea
 
   last 7 days           0 commits
-  🃏 "I don't always test my code, but when I do, it's in production."
+  🃏 "My IoT fridge has better uptime than my sleep schedule."
 ```
 <!--LIVE:END-->
 </details>
