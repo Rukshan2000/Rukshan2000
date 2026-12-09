@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Rukshan2000?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%8C%8D%20public%20repos-7-ff4fd8?style=for-the-badge&labelColor=0d1117" height="40" alt="Public repositories"/></a> <img src="https://img.shields.io/badge/%F0%9F%94%92%20private%20repos-184-7c3aed?style=for-the-badge&labelColor=0d1117" height="40" alt="Private repositories"/>
+<a href="https://github.com/Rukshan2000?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%8C%8D%20public%20repos-7-ff4fd8?style=for-the-badge&labelColor=0d1117" height="40" alt="Public repositories"/></a> <img src="https://img.shields.io/badge/%F0%9F%94%92%20private%20repos-185-7c3aed?style=for-the-badge&labelColor=0d1117" height="40" alt="Private repositories"/>
 
 <img src="assets/card-web.svg" width="19%"/> <img src="assets/card-mobile.svg" width="19%"/> <img src="assets/card-desktop.svg" width="19%"/> <img src="assets/card-iot.svg" width="19%"/> <img src="assets/card-ext.svg" width="19%"/> 
 <img src="assets/card-ai.svg" width="19%"/> <img src="assets/card-3d.svg" width="19%"/> <img src="assets/card-api.svg" width="19%"/> <img src="assets/card-sec.svg" width="19%"/> <img src="assets/card-games.svg" width="19%"/> 
@@ -32,14 +32,14 @@
 
 <!--PROOF:START-->
 ```text
-  📦 191 repositories (184 private · client & production work)
-  🔥 1,097 contributions in the last 12 months
-  🟢 93 repos shipped to in the last 12 months
+  📦 192 repositories (185 private · client & production work)
+  🔥 1,117 contributions in the last 12 months
+  🟢 94 repos shipped to in the last 12 months
   📅 building since 2023
 
   languages across all repos
   JavaScript   ████████████████████ 49
-  TypeScript   ███████████████████  47
+  TypeScript   ████████████████████ 48
   HTML         █████████████████    41
   Astro        ████                 11
   PHP          ██                   6
@@ -53,16 +53,16 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 08 Dec 2026 · 23:35 (Colombo)
+  ◉ LIVE · updated 09 Dec 2026 · 05:42 (Colombo)
 
   🔨 now building ...... shpycart-custom-web
   🏆 most active repo .. passkey-kit
   📝 last commit ....... "Add SkyLife, Vegetation, and ImportedModels modules for enha"
   🌡️ mood .............. 🚀 shipping new features
-  🕐 local time ........ 23:35 — 🦉 night-owl mode / or asleep
+  🕐 local time ........ 05:42 — ☕ booting up with tea
 
   last 7 days           0 commits
-  🃏 "Weeks of coding can save you hours of planning."
+  🃏 "It works on my machine. Ship the machine."
 ```
 <!--LIVE:END-->
 </details>
