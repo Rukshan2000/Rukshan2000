@@ -33,7 +33,7 @@
 <!--PROOF:START-->
 ```text
   📦 197 repositories (189 private · client & production work)
-  🔥 1,222 contributions in the last 12 months
+  🔥 1,232 contributions in the last 12 months
   🟢 99 repos shipped to in the last 12 months
   📅 building since 2023
 
@@ -53,15 +53,15 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 17 Dec 2026 · 11:37 (Colombo)
+  ◉ LIVE · updated 17 Dec 2026 · 17:35 (Colombo)
 
   🔨 now building ...... server-monitoring
-  🏆 most active repo .. cmb-ride
-  📝 last commit ....... "Add dashboard server uninstall script"
+  🏆 most active repo .. server-monitoring
+  📝 last commit ....... "Add MIT license"
   🌡️ mood .............. 🚀 shipping new features
-  🕐 local time ........ 11:37 — 💻 probably coding
+  🕐 local time ........ 17:35 — 💻 probably coding
 
-  last 7 days        █  1 commits
+  last 7 days        █  11 commits
   🃏 "There's no place like 127.0.0.1"
 ```
 <!--LIVE:END-->
