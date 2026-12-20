@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Rukshan2000?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%8C%8D%20public%20repos-8-ff4fd8?style=for-the-badge&labelColor=0d1117" height="40" alt="Public repositories"/></a> <img src="https://img.shields.io/badge/%F0%9F%94%92%20private%20repos-190-7c3aed?style=for-the-badge&labelColor=0d1117" height="40" alt="Private repositories"/>
+<a href="https://github.com/Rukshan2000?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%8C%8D%20public%20repos-8-ff4fd8?style=for-the-badge&labelColor=0d1117" height="40" alt="Public repositories"/></a> <img src="https://img.shields.io/badge/%F0%9F%94%92%20private%20repos-191-7c3aed?style=for-the-badge&labelColor=0d1117" height="40" alt="Private repositories"/>
 
 <img src="assets/card-web.svg" width="19%"/> <img src="assets/card-mobile.svg" width="19%"/> <img src="assets/card-desktop.svg" width="19%"/> <img src="assets/card-iot.svg" width="19%"/> <img src="assets/card-ext.svg" width="19%"/> 
 <img src="assets/card-ai.svg" width="19%"/> <img src="assets/card-3d.svg" width="19%"/> <img src="assets/card-api.svg" width="19%"/> <img src="assets/card-sec.svg" width="19%"/> <img src="assets/card-games.svg" width="19%"/> 
@@ -32,14 +32,14 @@
 
 <!--PROOF:START-->
 ```text
-  📦 198 repositories (190 private · client & production work)
-  🔥 1,243 contributions in the last 12 months
-  🟢 100 repos shipped to in the last 12 months
+  📦 199 repositories (191 private · client & production work)
+  🔥 1,246 contributions in the last 12 months
+  🟢 101 repos shipped to in the last 12 months
   📅 building since 2023
 
   languages across all repos
+  JavaScript   ████████████████████ 52
   TypeScript   ████████████████████ 51
-  JavaScript   ████████████████████ 51
   HTML         ████████████████     41
   Astro        ████                 11
   PHP          ██                   6
@@ -53,13 +53,13 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 20 Dec 2026 · 11:36 (Colombo)
+  ◉ LIVE · updated 20 Dec 2026 · 17:35 (Colombo)
 
   🔨 now building ...... passkey-kit
   🏆 most active repo .. server-monitoring
   📝 last commit ....... "Superadmin role: only they see API keys and hidden service a"
   🌡️ mood .............. 🚀 shipping new features
-  🕐 local time ........ 11:36 — 💻 probably coding
+  🕐 local time ........ 17:35 — 💻 probably coding
 
   last 7 days     █     19 commits
   🃏 "Git commit -m 'final_final_v3_really_final'"
