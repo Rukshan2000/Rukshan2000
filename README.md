@@ -33,7 +33,7 @@
 <!--PROOF:START-->
 ```text
   📦 199 repositories (191 private · client & production work)
-  🔥 1,241 contributions in the last 12 months
+  🔥 1,242 contributions in the last 12 months
   🟢 101 repos shipped to in the last 12 months
   📅 building since 2023
 
@@ -53,15 +53,15 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 21 Dec 2026 · 05:41 (Colombo)
+  ◉ LIVE · updated 21 Dec 2026 · 11:39 (Colombo)
 
   🔨 now building ...... passkey-kit
   🏆 most active repo .. server-monitoring
-  📝 last commit ....... "Fix MySQL adapter tests for mysql2 3.27 public key retrieval"
+  📝 last commit ....... "Update dependencies, test Node 26, bump setup-node to v6"
   🌡️ mood .............. 🧯 debugging the matrix
-  🕐 local time ........ 05:41 — ☕ booting up with tea
+  🕐 local time ........ 11:39 — 💻 probably coding
 
-  last 7 days    █      20 commits
+  last 7 days    █ ▁    21 commits
   🃏 "It works on my machine. Ship the machine."
 ```
 <!--LIVE:END-->
