@@ -34,7 +34,7 @@
 ```text
   📦 199 repositories (192 private · client & production work)
   🔥 1,249 contributions in the last 12 months
-  🟢 101 repos shipped to in the last 12 months
+  🟢 100 repos shipped to in the last 12 months
   📅 building since 2023
 
   languages across all repos
@@ -53,16 +53,16 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 23 Dec 2026 · 23:34 (Colombo)
+  ◉ LIVE · updated 24 Dec 2026 · 05:40 (Colombo)
 
   🔨 now building ...... passkey-kit
   🏆 most active repo .. server-monitoring
   📝 last commit ....... "Update dependencies, test Node 26, bump setup-node to v6"
   🌡️ mood .............. 🧯 debugging the matrix
-  🕐 local time ........ 23:34 — 🦉 night-owl mode / or asleep
+  🕐 local time ........ 05:40 — ☕ booting up with tea
 
-  last 7 days  █ ▁      21 commits
-  🃏 "It works on my machine. Ship the machine."
+  last 7 days   █       2 commits
+  🃏 "Hardware: the part of the computer you can kick."
 ```
 <!--LIVE:END-->
 </details>
