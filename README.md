@@ -34,7 +34,7 @@
 ```text
   📦 199 repositories (192 private · client & production work)
   🔥 1,250 contributions in the last 12 months
-  🟢 100 repos shipped to in the last 12 months
+  🟢 99 repos shipped to in the last 12 months
   📅 building since 2023
 
   languages across all repos
@@ -53,16 +53,16 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 29 Dec 2026 · 23:35 (Colombo)
+  ◉ LIVE · updated 30 Dec 2026 · 05:40 (Colombo)
 
   🔨 now building ...... cmb-ride
   🏆 most active repo .. server-monitoring
-  📝 last commit ....... "Make Colombo more realistic: real vehicles, open shops, dens"
-  🌡️ mood .............. 🧯 debugging the matrix
-  🕐 local time ........ 23:35 — 🦉 night-owl mode / or asleep
+  📝 last commit ....... "Add TrainModel and Rider classes for vehicle simulation"
+  🌡️ mood .............. 🚀 shipping new features
+  🕐 local time ........ 05:40 — ☕ booting up with tea
 
-  last 7 days        █  1 commits
-  🃏 "It works on my machine. Ship the machine."
+  last 7 days       █   2 commits
+  🃏 "There's no place like 127.0.0.1"
 ```
 <!--LIVE:END-->
 </details>
