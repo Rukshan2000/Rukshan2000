@@ -33,7 +33,7 @@
 <!--PROOF:START-->
 ```text
   📦 199 repositories (192 private · client & production work)
-  🔥 1,251 contributions in the last 12 months
+  🔥 1,253 contributions in the last 12 months
   🟢 99 repos shipped to in the last 12 months
   📅 building since 2023
 
@@ -53,13 +53,13 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 31 Dec 2026 · 17:36 (Colombo)
+  ◉ LIVE · updated 31 Dec 2026 · 23:34 (Colombo)
 
   🔨 now building ...... cmb-ride
   🏆 most active repo .. server-monitoring
   📝 last commit ....... "Add open-world career, shop, property and on-foot play"
   🌡️ mood .............. 🚀 shipping new features
-  🕐 local time ........ 17:36 — 💻 probably coding
+  🕐 local time ........ 23:34 — 🦉 night-owl mode / or asleep
 
   last 7 days      █▃   4 commits
   🃏 "I don't always test my code, but when I do, it's in production."
