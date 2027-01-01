@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Rukshan2000?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%8C%8D%20public%20repos-7-ff4fd8?style=for-the-badge&labelColor=0d1117" height="40" alt="Public repositories"/></a> <img src="https://img.shields.io/badge/%F0%9F%94%92%20private%20repos-192-7c3aed?style=for-the-badge&labelColor=0d1117" height="40" alt="Private repositories"/>
+<a href="https://github.com/Rukshan2000?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%8C%8D%20public%20repos-7-ff4fd8?style=for-the-badge&labelColor=0d1117" height="40" alt="Public repositories"/></a> <img src="https://img.shields.io/badge/%F0%9F%94%92%20private%20repos-193-7c3aed?style=for-the-badge&labelColor=0d1117" height="40" alt="Private repositories"/>
 
 <img src="assets/card-web.svg" width="19%"/> <img src="assets/card-mobile.svg" width="19%"/> <img src="assets/card-desktop.svg" width="19%"/> <img src="assets/card-iot.svg" width="19%"/> <img src="assets/card-ext.svg" width="19%"/> 
 <img src="assets/card-ai.svg" width="19%"/> <img src="assets/card-3d.svg" width="19%"/> <img src="assets/card-api.svg" width="19%"/> <img src="assets/card-sec.svg" width="19%"/> <img src="assets/card-games.svg" width="19%"/> 
@@ -32,14 +32,14 @@
 
 <!--PROOF:START-->
 ```text
-  📦 199 repositories (192 private · client & production work)
-  🔥 1,253 contributions in the last 12 months
+  📦 200 repositories (193 private · client & production work)
+  🔥 1,257 contributions in the last 12 months
   🟢 99 repos shipped to in the last 12 months
   📅 building since 2023
 
   languages across all repos
+  TypeScript   ████████████████████ 52
   JavaScript   ████████████████████ 52
-  TypeScript   ████████████████████ 51
   HTML         ████████████████     41
   Astro        ████                 11
   PHP          ██                   6
@@ -53,16 +53,16 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 31 Dec 2026 · 23:34 (Colombo)
+  ◉ LIVE · updated 01 Jan 2027 · 05:42 (Colombo)
 
   🔨 now building ...... cmb-ride
   🏆 most active repo .. server-monitoring
   📝 last commit ....... "Add open-world career, shop, property and on-foot play"
   🌡️ mood .............. 🚀 shipping new features
-  🕐 local time ........ 23:34 — 🦉 night-owl mode / or asleep
+  🕐 local time ........ 05:42 — ☕ booting up with tea
 
-  last 7 days      █▃   4 commits
-  🃏 "I don't always test my code, but when I do, it's in production."
+  last 7 days     █▃    4 commits
+  🃏 "Weeks of coding can save you hours of planning."
 ```
 <!--LIVE:END-->
 </details>
