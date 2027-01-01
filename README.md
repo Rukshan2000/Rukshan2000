@@ -33,14 +33,14 @@
 <!--PROOF:START-->
 ```text
   📦 200 repositories (193 private · client & production work)
-  🔥 1,257 contributions in the last 12 months
+  🔥 1,258 contributions in the last 12 months
   🟢 99 repos shipped to in the last 12 months
   📅 building since 2023
 
   languages across all repos
   TypeScript   ████████████████████ 52
-  JavaScript   ████████████████████ 52
-  HTML         ████████████████     41
+  JavaScript   ████████████████████ 51
+  HTML         ████████████████     42
   Astro        ████                 11
   PHP          ██                   6
   Dart         █                    3
@@ -53,13 +53,13 @@
 
 <!--LIVE:START-->
 ```text
-  ◉ LIVE · updated 01 Jan 2027 · 17:36 (Colombo)
+  ◉ LIVE · updated 01 Jan 2027 · 23:35 (Colombo)
 
   🔨 now building ...... cmb-ride
   🏆 most active repo .. server-monitoring
   📝 last commit ....... "Add open-world career, shop, property and on-foot play"
   🌡️ mood .............. 🚀 shipping new features
-  🕐 local time ........ 17:36 — 💻 probably coding
+  🕐 local time ........ 23:35 — 🦉 night-owl mode / or asleep
 
   last 7 days     █▃    4 commits
   🃏 "Weeks of coding can save you hours of planning."
